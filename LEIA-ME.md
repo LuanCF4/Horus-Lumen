@@ -1,4 +1,4 @@
-# Lúmen
+# <img src="images/icon.svg" width="42" height="42" align="absmiddle" alt=""> Lúmen
 
 [English](README.md) · [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android#addons) · 2 filtros · 10 estilos
 
@@ -24,6 +24,8 @@ Halo em camada (6) · Brilho óptico (4)
 
 ## Instalação
 
-Abra **Configurações → Addons → Loja de addons → Comunidade** e procure **Lúmen**. Para instalar pelo arquivo acima, use **Configurações → Addons → Instalar addon**. Revise o acesso ao projeto antes de confirmar.
+1. [Baixe o arquivo Lumen.horusaddon](https://github.com/LuanCF4/Horus-Lumen/releases/download/v1.0.0/Lumen.horusaddon) no dispositivo.
+2. No Hórus, abra **Configurações → Addons → Instalar addon** e selecione o arquivo. Confira as permissões antes de confirmar.
+3. Abra uma imagem e acesse **Filtros → Lúmen**. O addon funciona offline após a instalação.
 
 Testado na beta 204 do Hórus Design em testes locais com o renderizador Android. Solicita apenas acesso à edição do projeto. [Relatar problema](https://github.com/LuanCF4/Horus-Lumen/issues).

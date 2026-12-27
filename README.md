@@ -1,4 +1,4 @@
-# Lúmen
+# <img src="images/icon.svg" width="42" height="42" align="absmiddle" alt=""> Lúmen
 
 [Português](LEIA-ME.md) · [Hórus Design](https://github.com/LuanCF4/Horus-Design-Android#addons) · 2 filters · 10 presets
 
@@ -24,6 +24,8 @@ Glow layer (6) · Optical glow (4)
 
 ## Install
 
-Open **Settings → Addons → Addon store → Community** and look for **Lúmen**. For a local install, download the file above and choose **Settings → Addons → Install addon**. Review project access before confirming.
+1. [Download Lumen.horusaddon](https://github.com/LuanCF4/Horus-Lumen/releases/download/v1.0.0/Lumen.horusaddon) to your device.
+2. Open **Settings → Addons → Install addon** in Hórus and choose the file. Review the permissions before confirming.
+3. Open an image and choose **Filters → Lúmen**. The addon works offline once installed.
 
 Tested with Hórus Design beta 204 in local Android renderer tests. Only project editing access is requested. [Report a problem](https://github.com/LuanCF4/Horus-Lumen/issues).
