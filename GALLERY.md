@@ -1,6 +1,6 @@
-# Lúmen · All presets
+# Bloom Burst · All presets
 
-[← Lúmen](README.md) · [Português](GALERIA.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Lumen/releases/download/v1.0.0/Lumen-Preview.html)
+[← Bloom Burst](README.md) · [Português](GALERIA.md) · [Offline comparison](https://github.com/LuanCF4/Horus-Lumen/releases/download/v1.0.1/Bloom-Burst-Preview.html)
 
 Open any image at full size. The artwork is original. Each sequence uses the same 560 × 280 input, rendered with the Hórus beta 204 engine in preset order.
 

@@ -1,6 +1,6 @@
-# Lúmen · Todos os estilos
+# Bloom Burst · Todos os estilos
 
-[← Lúmen](LEIA-ME.md) · [English](GALLERY.md) · [Comparador offline](https://github.com/LuanCF4/Horus-Lumen/releases/download/v1.0.0/Lumen-Preview.html)
+[← Bloom Burst](LEIA-ME.md) · [English](GALLERY.md) · [Comparador offline](https://github.com/LuanCF4/Horus-Lumen/releases/download/v1.0.1/Bloom-Burst-Preview.html)
 
 Abra qualquer imagem em tamanho real. A arte é original. Cada sequência usa a mesma imagem de 560 × 280, processada pelo motor da beta 204 do Hórus na ordem dos estilos.
 
